@@ -1,0 +1,6 @@
+# Build output
+goread.exe
+goread
+
+# Local data (-local flag)
+# data.json
